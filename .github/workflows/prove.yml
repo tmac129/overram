@@ -1,0 +1,20 @@
+# A ogni modifica prova OverRam su un macOS vero, con il Python più vecchio e con il più nuovo.
+name: Prove
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  prove:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest]
+        python: ["3.9", "3.x"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python test_app.py
+      - run: python test_code.py
