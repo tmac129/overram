@@ -1,0 +1,26 @@
+name: L'ho provata sul mio PC / Tried it on my PC
+description: Va bene anche se funziona tutto / Also when everything works
+body:
+  - type: markdown
+    attributes:
+      value: Aiuta soprattutto chi ha un Mac diverso da quelli da 16 GB. Non incollare dati privati. / Most useful from Macs other than 16 GB ones. Do not paste private data.
+  - type: input
+    id: pc
+    attributes:
+      label: Sistema, processore, RAM, scheda grafica / System, processor, RAM, graphics card
+    validations:
+      required: true
+  - type: input
+    id: modello
+    attributes:
+      label: Modello / Model
+  - type: input
+    id: velocita
+    attributes:
+      label: Velocità misurata in «Il mio PC» / Speed measured in "My PC"
+  - type: textarea
+    id: come
+    attributes:
+      label: Come è andata / How it went
+    validations:
+      required: true

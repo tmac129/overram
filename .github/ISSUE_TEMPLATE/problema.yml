@@ -1,0 +1,27 @@
+name: Qualcosa non funziona / Something is wrong
+description: Un errore o un comportamento strano / An error or odd behaviour
+body:
+  - type: markdown
+    attributes:
+      value: Questa pagina è pubblica, non incollare chat o dati privati. / This page is public, do not paste chats or private data.
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa è successo e cosa ti aspettavi / What happened and what you expected
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Sistema, RAM, scheda grafica / System, RAM, graphics card
+      placeholder: macOS 26, 16 GB, chip Apple
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di OverRam e modello / OverRam version and model
+  - type: textarea
+    id: registri
+    attributes:
+      label: Ultime righe di motore.log o errori.log, controllate / Last lines of motore.log or errori.log, checked
