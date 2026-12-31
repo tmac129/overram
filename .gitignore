@@ -1,0 +1,31 @@
+# quello che OverRam scarica e scrive su ogni computer
+modelli/
+motore/
+finestra/
+squadra.json
+squadra.ini
+codice.json
+lingua.txt
+conversazioni/
+utilizzo.json
+misura.json
+api.json
+codice.ini
+codice.command
+senza-scheda*
+*.log
+__pycache__/
+.DS_Store
+
+# le prove da cui è nata OverRam: restano solo su questo computer
+.claude/
+PROVE.md
+staffetta.py
+confronto.py
+problemi.py
+modelli.ini
+risultati.jsonl
+OverRam-*.zip
+
+# il materiale per i video
+lancio/
